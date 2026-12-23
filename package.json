@@ -1,0 +1,49 @@
+{
+  "name": "three-terrain-lod-stitcher",
+  "version": "0.1.0",
+  "description": "Seam-preserving grid terrain LOD index builder and hysteretic tile controller for Three.js. Eliminates T-junction cracks without skirts by keeping every outer boundary vertex intact.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.mjs",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    },
+    "./stitch": "./src/stitch.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:coverage": "node --test --experimental-test-coverage test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "three": ">=0.150.0"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "terrain",
+    "lod",
+    "t-junction",
+    "geometry",
+    "mesh",
+    "stitching",
+    "gamedev",
+    "mobile"
+  ]
+}
